@@ -2,11 +2,11 @@
 name: Jobs Test
 
 on:
-#   push:
-  workflow_run:
-    workflows: ["First Workflow"]
-    types:
-      - completed
+  push:
+#   workflow_run:
+#     workflows: ["First Workflow"]
+#     types:
+#       - completed
   
 
 jobs:
