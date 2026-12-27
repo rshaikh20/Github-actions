@@ -11,7 +11,7 @@ jobs:
       - name: get-repo-code
         uses: actions/checkout@v4
 
-      - name: validate html file
+      - name: validate home file
         run: test -f index.html
 
       - name: validate js file
